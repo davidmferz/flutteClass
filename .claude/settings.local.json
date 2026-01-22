@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter doctor:*)",
+      "Bash(flutter run:*)",
+      "Bash(flutter emulators:*)",
+      "Bash(xcrun simctl list:*)",
+      "Bash(pkill:*)",
+      "Bash(open:*)",
+      "Bash(xcrun simctl boot:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(xcrun simctl runtime:*)",
+      "Bash(xcrun simctl create:*)",
+      "Bash(flutter clean:*)",
+      "Bash(for i in {1..30})",
+      "Bash(do sleep 5)",
+      "Bash(echo:*)",
+      "Bash(if grep -q \"Flutter run key commands\" /private/tmp/claude/-Users-davidmelchor-Documents-base/tasks/b05cf30.output)",
+      "Bash(then echo \"BUILD SUCCESS!\")",
+      "Bash(break)",
+      "Bash(fi)",
+      "Bash(if grep -q \"Failed to build\\\\|Error launching\" /private/tmp/claude/-Users-davidmelchor-Documents-base/tasks/b05cf30.output)",
+      "Bash(then echo \"BUILD FAILED!\")",
+      "Bash(done)",
+      "Bash(chmod:*)",
+      "Bash(code:*)"
+    ]
+  }
+}
